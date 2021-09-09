@@ -1,6 +1,6 @@
 # Release notes
 
-## 3.0.1 (2021-07-13)
+## 3.0.5 (2021-08-10)
 
 * Require python 3.6+, simplified bootstrap (giving up on pex)
 
@@ -12,3 +12,7 @@
   * New bootstrap script `get-pickley`
 
   * `pickley` does not try and "bootstrap itself" anymore (used to re-install itself as a venv, from pex)
+
+* Upgrade pickley automatically as well when installing bundles
+
+* Added `version-check` command
