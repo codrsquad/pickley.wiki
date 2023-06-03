@@ -1,0 +1,17 @@
+===============================  ======================================  ==========================================
+Comparison                       pickley                                 pipx
+===============================  ======================================  ==========================================
+Initial commit                   Aug 2018                                Oct 2018
+First release                    Aug 2018                                Nov 2018
+``--dryrun`` mode                Yes                                     No
+Test coverage                    100%                                    85%
+Lines of code                    4k                                      10k
+Dependencies                     4                                       8
+Configurable                     Yes                                     No
+Self-upgrade                     Yes                                     No
+Self-healing                     Yes                                     No
+Works from                       Any folder it is dropped in (portable)  ``~/.local/bin``, or ``PIPX_ROOT`` env var
+Patforms                         Linux, macOS                            Linux, macOS, Windows
+===============================  ======================================  ==========================================
+
+Quick comparison as of June 2023
