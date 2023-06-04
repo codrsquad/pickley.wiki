@@ -15,7 +15,7 @@ Quick comparison as of June 2023
 
 | Comparison | pickley | pipx |
 | --- | --- | --- |
-| Self-upgrade, self-heal | Yes | No |
+| Self-upgrading wrapper | Yes | No |
 | Configurable | Yes | No |
 | `--dryrun` | Yes| No |
 | Test coverage | 100% | 85% |
