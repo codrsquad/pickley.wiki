@@ -5,8 +5,8 @@
 - `pickley` is designed to be automated for use by other tools, via an **optional configuration**.
 - It can optionally seed a `~/.config/pip/pip.conf`, to automatically configure usage of an internal pypi mirror.
 - It can install python CLIs from git urls
-- It can package installed CLIs via venvs, but can also deliver a `pex` package
-  (more packagers could be supported in the future, would love to support `nuitka` eventually)
+- It can package installed CLIs via venvs, but can also deliver a [pex](https://pypi.org/project/pex/) package
+  (more packagers could be supported in the future, would love to support [nuitka](https://github.com/Nuitka/Nuitka) eventually)
 - It can `package` local folders as well, for example it can package
   an `/apps/my-package` for use in docker or on instances, optionally auto-adding
   symlinks `/usr/local/bin/my-cli -> /apps/my-package/bin/my-cli` for example.
