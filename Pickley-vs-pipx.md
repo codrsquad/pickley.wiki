@@ -5,6 +5,7 @@
 - `pickley` is designed to be automated for use by other tools, via an **optional configuration**.
 - It can optionally seed a `~/.config/pip/pip.conf`, to automatically configure usage of an internal pypi mirror.
 - It can install python CLIs from git urls
+- "Bundles" can be configured, for example one can configure a bundle called `my-team-tools: poetry hatch ruff`, and then `pickley install bundle:my-team-tools`
 - It can package installed CLIs via venvs, but can also deliver a [pex](https://pypi.org/project/pex/) package
   (more packagers could be supported in the future, would love to support [nuitka](https://github.com/Nuitka/Nuitka) eventually)
 - It can `package` local folders as well, for example it can package
