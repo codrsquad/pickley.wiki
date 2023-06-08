@@ -16,7 +16,7 @@ Quick comparison as of June 2023
 | Comparison | pickley | pipx |
 | --- | --- | --- |
 | Self-upgrading wrapper | Yes | No |
-| Configurable | Yes | No |
+| Configurable | Yes | No (except for env vars `PIPX_HOME`, `PIPX_BIN_DIR` and `PIPX_DEFAULT_PYTHON`) |
 | `--dryrun` | Yes| No |
 | Test coverage | 100% | 85% |
 | Lines of code | 4k | 10k |
