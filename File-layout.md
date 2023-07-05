@@ -12,8 +12,7 @@ File structure at ``<base>`` installation folder, example ``~/.local/bin``::
     │  ├─ config.json                   # Optional configuration provided by user
     │  ├─ tox.lock                      # Lock while installation is in progress
     │  ├─ tox.manifest.json             # PackageSpec.manifest_path: Metadata on current installation
-    │  ├─ tox/ -> tox-2.9.1/            # PackageSpec.active_install_path: Symlink to current actual installation
-    │  └─ tox-2.9.1/                    # Actual installation
+    │  └─ tox-2.9.1/                    # PackageSpec.active_install_path: Venv containing actual installation
     │     ├─ bin/...
     │     └─ .manifest.json             # Metadata on this installation
     ├─ pickley -> .pk/pickley-4.0.0/... # pickley itself
